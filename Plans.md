@@ -1,1 +1,0 @@
-* Add splash screen
