@@ -1,8 +1,9 @@
 # TO-DO
 * Keep working on inventory system.
-    * Add item IDs.
-    * Only add item to new slot if there's not already an item with same ID, otherwise just stack items.
-    * Implement Inventory::remove_item().
+    * Add item inventories.
+    * ~~Add item IDs.~~
+    * ~~Only add item to new slot if there's not already an item with same ID, otherwise just stack items.~~
+    * ~~Implement Inventory::removeitem().~~
 * Add skill system, defined in Character class.
     * All attacks are just skills granted by weapons.
 * Make splash screen like way better.
