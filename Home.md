@@ -13,8 +13,10 @@
         * Specific weapon gets passed to this skill for damage calculation, etc.
 * Add class system.
     * Choosing a class gives player access to class specific skills.
-* Add item system.
+* Add weapon system.
     * Weapons should grant skills to be used by the player.
+* Add skills system.
+    * Skills menu should present all skills granted by equipped weapon & class.
 * Make splash screen like way better.
 * ~~Add attributes system, where health, mana, and stamina are derived from main attributes, will probably be based on systems used by Oblivion or Fallout.~~
     * ~~Main attributes: Endurance, Intelligence, Agility, Strength, Personality, Perception, Luck~~
