@@ -1,4 +1,10 @@
 # TO-DO
+* Add map system.
+    * Map is multiple arrays.
+    * First array is terrain data.
+    * Second array is lists of entities on each grid space.
+    * Give player ability to move freely across the map.
+    * Give NPCs AI to move across the map themselves.
 * Keep working on inventory system.
     * Add item inventories (chests, corpses, etc).
     * ~~Add special inventory slot to hold equipped weapon.~~
