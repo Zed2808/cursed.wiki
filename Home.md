@@ -1,4 +1,5 @@
 # TO-DO
+* Add data files to read items, characters, tiles, etc. from.
 * Add map system.
     * Map is multiple arrays.
     * First array is terrain data.
